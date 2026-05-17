@@ -1,0 +1,5 @@
+streamlit
+gtts
+os
+docx
+PyPDF2
